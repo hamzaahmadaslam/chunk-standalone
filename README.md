@@ -49,7 +49,7 @@ probabilities next to every verdict. Every word in it comes from your files or f
 Needs Node.js 20 or later.
 
 ```sh
-npm install -g github:hamzaahmadaslam/chunk-standalone
+npm install -g @hamzaahmadaslam/chunk-standalone
 ```
 
 ## Usage
